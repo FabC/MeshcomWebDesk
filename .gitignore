@@ -42,3 +42,6 @@ installer/output/
 ## License generation tools (privat – NIEMALS committen!)
 ## Gesamter tools/-Ordner bleibt lokal und wird nicht in Git aufgenommen.
 tools/
+
+/keys
+appsettings.json.iu5gez
